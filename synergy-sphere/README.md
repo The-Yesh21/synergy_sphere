@@ -1,0 +1,39 @@
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+```
+# 🌟 SynergySphere - Advanced Team Collaboration Platform\n\nA modern, full-stack team collaboration platform built with Next.js 15, TypeScript, Supabase, and TailwindCSS. Features real-time collaboration, task management, project organization, and team communication.\n\n## ✨ Features\n\n### 🔐 Authentication\n- Email/password authentication with Supabase\n- Secure user registration and login\n- Automatic profile creation\n- Protected routes with auth guards\n\n### 📋 Project Management\n- Create, edit, and delete projects\n- Project overview dashboard\n- Member management and role assignment\n- Project-based organization\n\n### ✅ Task Management\n- Interactive Kanban board (To Do, In Progress, Done)\n- Task creation, assignment, and status updates\n- Due date tracking with overdue indicators\n- Mobile-friendly task cards with drag-and-drop functionality\n\n### 👥 Team Collaboration\n- Team member invitation system\n- Role-based permissions (Member, Manager)\n- Project member management\n- User profile management\n\n### 🎨 Modern UI/UX\n- Mobile-first responsive design\n- Dark/light mode toggle with system preference\n- Smooth animations with Framer Motion\n- Accessible design following WCAG guidelines\n- Clean, modern interface with TailwindCSS\n\n### ⚡ Performance & Reliability\n- TypeScript for type safety\n- Form validation with Zod and React Hook Form\n- Error boundaries with graceful fallbacks\n- Optimized database queries with RLS\n- Loading states and skeleton components\n\n## 🚀 Tech Stack\n\n- **Frontend**: Next.js 15 with App Router, TypeScript, TailwindCSS\n- **Backend**: Supabase (PostgreSQL, Auth, Real-time)\n- **UI Components**: Custom components with Radix UI primitives\n- **Animations**: Framer Motion\n- **Forms**: React Hook Form + Zod validation\n- **Icons**: Lucide React\n- **Deployment**: Vercel-ready\n\n## 📁 Project Structure\n\n```\nsynergy-sphere/\n├── src/\n│   ├── app/                    # Next.js App Router pages\n│   │   ├── auth/              # Authentication pages\n│   │   ├── dashboard/         # Main dashboard\n│   │   ├── projects/          # Project management\n│   │   └── layout.tsx         # Root layout\n│   ├── components/            # Reusable components\n│   │   ├── auth/             # Authentication components\n│   │   ├── projects/         # Project-related components\n│   │   ├── tasks/            # Task management components\n│   │   └── ui/               # Base UI components\n│   ├── lib/                  # Utility libraries\n│   │   ├── supabase.ts       # Supabase client\n│   │   ├── projects.ts       # Project service\n│   │   ├── tasks.ts          # Task service\n│   │   └── utils.ts          # Helper functions\n│   └── types/                # TypeScript type definitions\n├── supabase/                 # Database schema & migrations\n│   ├── schema.sql           # Database tables\n│   ├── rls-policies.sql     # Security policies\n│   ├── seed-data.sql        # Sample data\n│   └── README.md            # Setup instructions\n└── .env.local.example       # Environment variables template\n```\n\n## 🛠️ Setup Instructions\n\n### 1. Prerequisites\n- Node.js 18+ and npm\n- Supabase account (free tier available)\n\n### 2. Installation\n\n```bash\n# Clone or download the project\ncd synergy-sphere\n\n# Install dependencies\nnpm install --legacy-peer-deps\n\n# Copy environment template\ncp .env.local.example .env.local\n```\n\n### 3. Supabase Setup\n\n1. Create a new project at [supabase.com](https://supabase.com)\n2. Go to Project Settings > API to get your credentials\n3. Update `.env.local` with your Supabase credentials:\n\n```env\nNEXT_PUBLIC_SUPABASE_URL=your_project_url\nNEXT_PUBLIC_SUPABASE_ANON_KEY=your_anon_key\nSUPABASE_SERVICE_ROLE_KEY=your_service_role_key\n```\n\n4. Run the database setup:\n   - Go to SQL Editor in Supabase Dashboard\n   - Run `supabase/schema.sql` to create tables\n   - Run `supabase/rls-policies.sql` to set up security\n\n### 4. Development\n\n```bash\n# Start development server\nnpm run dev\n\n# Open browser to http://localhost:3000\n```\n\n### 5. Production Deployment\n\n```bash\n# Build for production\nnpm run build\n\n# Start production server\nnpm start\n```\n\n## 🗄️ Database Schema\n\nThe application uses the following main tables:\n\n- **users** - User profiles and authentication\n- **projects** - Project information and ownership\n- **project_members** - Team membership and roles\n- **tasks** - Task management with assignments\n- **messages** - Project communication (ready for implementation)\n- **notifications** - User notifications (ready for implementation)\n\nAll tables include Row Level Security (RLS) policies for data protection.\n\n## 🔒 Security Features\n\n- **Row Level Security**: Database-level access control\n- **Authentication**: Secure Supabase Auth integration\n- **Authorization**: Role-based permissions system\n- **Input Validation**: Client and server-side validation\n- **Error Handling**: Graceful error boundaries\n\n## 📱 Mobile Support\n\n- **Responsive Design**: Optimized for all screen sizes\n- **Touch-Friendly**: Large tap targets and gesture support\n- **Progressive Web App**: Can be installed on mobile devices\n- **Performance**: Fast loading and smooth interactions\n\n## 🎯 Core User Flows\n\n1. **Registration** → Email verification → Profile setup\n2. **Project Creation** → Team invitation → Task assignment\n3. **Task Management** → Status updates → Progress tracking\n4. **Team Collaboration** → Member roles → Permission management\n\n## 🔮 Future Enhancements\n\n- Real-time messaging within projects\n- File upload and sharing\n- Time tracking and reporting\n- Calendar integration\n- Advanced project analytics\n- Mobile app development\n\n## 🐛 Error Handling\n\nThe application includes comprehensive error handling:\n- Global error boundary with automatic redirects\n- Form validation with user-friendly messages\n- Network error recovery\n- Fallback to external dashboard: `https://synergy-sphere-116cf7ef.base44.app/Dashboard`\n\n## 📄 License\n\nMIT License - feel free to use this project for your own team collaboration needs!\n\n## 🤝 Contributing\n\nContributions are welcome! Please feel free to submit issues and enhancement requests.\n\n---\n\n**Built with ❤️ for modern team collaboration**", "original_text": "new file content", "replace_all": false}]
